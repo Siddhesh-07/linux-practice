@@ -1,3 +1,10 @@
+# ==========================================
+# LINUX COMMANDS CHEAT SHEET
+# ==========================================
+
+# ------------------------------------------
+# File & Directory Management
+# ------------------------------------------
 ls          - Lists files and directories
 cd          - Changes directory
 pwd         - Shows current directory path
@@ -5,43 +12,29 @@ cp          - Copies files/directories
 mv          - Moves or renames files/directories
 rm          - Removes files/directories
 cat         - Displays file contents
+stat        - Displays file metadata
+
+# ------------------------------------------
+# Searching
+# ------------------------------------------
 grep        - Searches for text/patterns
 find        - Searches for files/directories
+
+# ------------------------------------------
+# Permissions & Ownership
+# ------------------------------------------
 chmod       - Changes file permissions
 chown       - Changes file owner/group
-ps          - Shows running processes
-top         - Displays live system/process usage
-df          - Shows disk space usage
-du          - Shows file/directory size
-free        - Shows RAM and swap usage
-systemctl   - Manages system services
-journalctl  - Views system/service logs
-ip          - Shows/configures network settings
-ss          - Shows network connections/ports
-curl        - Sends requests to URLs/APIs
-ssh         - Connects to a remote server securely
+chgrp       - Changes a file's group ownership
+getfacl     - Displays file access control lists
+setfacl     - Modifies file access control lists
+
+# ------------------------------------------
+# User & Group Management
+# ------------------------------------------
 whoami      - Shows the current logged-in username
 who         - Shows users currently logged in
 id          - Shows user ID and group information
-ping        - Tests network connectivity
-traceroute  - Shows the network route to a destination
-nslookup    - Queries DNS records
-dig         - Performs DNS lookups
-wget        - Downloads files from URLs
-nc          - Tests network connections and ports
-route       - Displays or modifies routing tables
-iptables    - Manages firewall rules on systems using iptables
-dmesg       - Displays kernel messages
-lsblk       - Lists block devices and disks
-mount       - Mounts a filesystem
-umount      - Unmounts a filesystem
-fdisk       - Manages disk partition tables
-lsof        - Lists open files and their associated processes
-env         - Displays environment variables
-export      - Sets environment variables for the current shell
-nice        - Starts a process with a specified priority
-renice      - Changes the priority of a running process
-dmesg       - Displays kernel messages
 passwd      - Changes a user's password
 useradd     - Creates a user account
 usermod     - Modifies a user account
@@ -49,24 +42,85 @@ userdel     - Deletes a user account
 groupadd    - Creates a group
 groupmod    - Modifies a group
 groupdel    - Deletes a group
+getent      - Retrieves entries from system databases
+
+# ------------------------------------------
+# Process Management
+# ------------------------------------------
+ps          - Shows running processes
+top         - Displays live system/process usage
+nice        - Starts a process with a specified priority
+renice      - Changes the priority of a running process
+lsof        - Lists open files and their associated processes
+
+# ------------------------------------------
+# Service & Log Management
+# ------------------------------------------
+systemctl   - Manages system services
+journalctl  - Views system/service logs
+dmesg       - Displays kernel messages
+
+# ------------------------------------------
+# Disk & Filesystem Management
+# ------------------------------------------
+df          - Shows disk space usage
+du          - Shows file/directory size
 ncdu        - Interactively analyzes disk usage
+lsblk       - Lists block devices and disks
 blkid       - Displays block device identifiers
+fdisk       - Manages disk partition tables
+mount       - Mounts a filesystem
+umount      - Unmounts a filesystem
 tune2fs     - Adjusts ext2/ext3/ext4 filesystem parameters
 fsck        - Checks and repairs filesystems
+
+# ------------------------------------------
+# CPU & Memory Monitoring
+# ------------------------------------------
+free        - Shows RAM and swap usage
 lscpu       - Displays CPU architecture information
 lsmem       - Lists memory ranges and their status
 vmstat      - Reports memory, CPU, and system activity
 iostat      - Reports CPU and disk I/O statistics
 mpstat      - Reports CPU utilization statistics
+
+# ------------------------------------------
+# Networking
+# ------------------------------------------
+ip          - Shows/configures network settings
+ss          - Shows network connections/ports
+ping        - Tests network connectivity
+traceroute  - Shows the network route to a destination
+route       - Displays or modifies routing tables
+nc          - Tests network connections and ports
+iptables    - Manages firewall rules on systems using iptables
+
+# ------------------------------------------
+# DNS Tools
+# ------------------------------------------
+nslookup    - Queries DNS records
+dig         - Performs DNS lookups
+resolvectl  - Inspects or manages DNS resolution
+
+# ------------------------------------------
+# Web Requests & Downloads
+# ------------------------------------------
+curl        - Sends requests to URLs/APIs
+wget        - Downloads files from URLs
+
+# ------------------------------------------
+# Remote Access
+# ------------------------------------------
+ssh         - Connects to a remote server securely
+
+# ------------------------------------------
+# Environment Variables
+# ------------------------------------------
+env         - Displays environment variables
+export      - Sets environment variables for the current shell
+
+# ------------------------------------------
+# System Configuration
+# ------------------------------------------
 hostnamectl - Displays or manages hostname settings
 timedatectl - Displays or manages system time settings
-resolvectl  - Inspects or manages DNS resolution
-ncdu        - Interactively analyzes disk usage
-blkid       - Displays block device identifiers
-tune2fs     - Adjusts ext2/ext3/ext4 filesystem parameters
-fsck        - Checks and repairs filesystems
-chgrp       - Changes a file's group ownership
-getfacl     - Displays file access control lists
-setfacl     - Modifies file access control lists
-getent      - Retrieves entries from system databases
-stat        - Displays file metadata
