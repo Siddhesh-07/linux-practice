@@ -23,6 +23,8 @@ stat        - Displays file metadata
 # ------------------------------------------
 grep        - Searches for text/patterns
 find        - Searches for files/directories
+which       - Shows the path of a command
+whereis     - Locates binary, source, and man page of a command
 
 # ------------------------------------------
 # Permissions & Ownership
