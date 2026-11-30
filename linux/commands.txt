@@ -12,6 +12,10 @@ cp          - Copies files/directories
 mv          - Moves or renames files/directories
 rm          - Removes files/directories
 cat         - Displays file contents
+touch       - Creates an empty file or updates timestamps
+mkdir       - Creates a directory
+rmdir       - Removes an empty directory
+ln          - Creates hard or symbolic links
 stat        - Displays file metadata
 
 # ------------------------------------------
