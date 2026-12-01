@@ -27,6 +27,12 @@ which       - Shows the path of a command
 whereis     - Locates binary, source, and man page of a command
 
 # ------------------------------------------
+# Text Processing
+# ------------------------------------------
+sed         - Edits and transforms text streams
+awk         - Processes and analyzes text by columns/patterns
+
+# ------------------------------------------
 # Permissions & Ownership
 # ------------------------------------------
 chmod       - Changes file permissions
