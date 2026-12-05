@@ -34,6 +34,8 @@ awk         - Processes and analyzes text by columns/patterns
 cut         - Extracts sections from each line
 sort        - Sorts lines of text
 uniq        - Removes or counts duplicate lines
+wc          - Counts lines, words, and characters
+head        - Shows the first lines of a file
 
 # ------------------------------------------
 # Permissions & Ownership
