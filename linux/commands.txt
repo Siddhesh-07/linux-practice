@@ -36,6 +36,8 @@ sort        - Sorts lines of text
 uniq        - Removes or counts duplicate lines
 wc          - Counts lines, words, and characters
 head        - Shows the first lines of a file
+tail        - Shows the last lines of a file (tail -f follows live logs)
+less        - Views file contents page by page
 
 # ------------------------------------------
 # Permissions & Ownership
