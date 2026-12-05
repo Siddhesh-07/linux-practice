@@ -38,6 +38,9 @@ wc          - Counts lines, words, and characters
 head        - Shows the first lines of a file
 tail        - Shows the last lines of a file (tail -f follows live logs)
 less        - Views file contents page by page
+tee         - Writes output to both screen and a file
+xargs       - Builds and runs commands from input
+diff        - Compares two files line by line
 
 # ------------------------------------------
 # Permissions & Ownership
