@@ -31,6 +31,9 @@ whereis     - Locates binary, source, and man page of a command
 # ------------------------------------------
 sed         - Edits and transforms text streams
 awk         - Processes and analyzes text by columns/patterns
+cut         - Extracts sections from each line
+sort        - Sorts lines of text
+uniq        - Removes or counts duplicate lines
 
 # ------------------------------------------
 # Permissions & Ownership
