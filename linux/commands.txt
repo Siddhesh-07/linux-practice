@@ -74,6 +74,7 @@ top         - Displays live system/process usage
 nice        - Starts a process with a specified priority
 renice      - Changes the priority of a running process
 lsof        - Lists open files and their associated processes
+jobs        - Lists background jobs in the current shell
 
 # ------------------------------------------
 # Service & Log Management
