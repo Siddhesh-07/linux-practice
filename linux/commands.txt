@@ -71,6 +71,9 @@ getent      - Retrieves entries from system databases
 # ------------------------------------------
 ps          - Shows running processes
 top         - Displays live system/process usage
+htop        - Interactive process viewer
+pstree      - Shows processes in a tree layout
+pgrep       - Finds process IDs by name
 kill        - Sends a signal to a process by PID
 killall     - Kills processes by name
 pkill       - Kills processes by name/pattern
