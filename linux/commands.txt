@@ -119,11 +119,18 @@ mpstat      - Reports CPU utilization statistics
 # Networking
 # ------------------------------------------
 ip          - Shows/configures network settings
+ifconfig    - Shows/configures network interfaces (legacy)
 ss          - Shows network connections/ports
+netstat     - Shows network connections and routing (legacy)
 ping        - Tests network connectivity
 traceroute  - Shows the network route to a destination
+mtr         - Combines ping and traceroute in real time
 route       - Displays or modifies routing tables
+arp         - Shows or modifies the ARP cache
 nc          - Tests network connections and ports
+telnet      - Tests TCP connectivity to a host/port
+nmap        - Scans hosts for open ports and services
+tcpdump     - Captures and analyzes network packets
 iptables    - Manages firewall rules on systems using iptables
 
 # ------------------------------------------
