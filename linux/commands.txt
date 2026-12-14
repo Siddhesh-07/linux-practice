@@ -146,7 +146,9 @@ resolvectl  - Inspects or manages DNS resolution
 sudo        - Runs a command with elevated privileges
 su          - Switches to another user
 ufw         - Manages firewall rules (Ubuntu)
-±++++++++++++++++$@#$_@34_
+firewall-cmd - Manages firewalld rules (RHEL/CentOS)
+fail2ban-client - Manages Fail2ban bans and jails
+sestatus    - Shows SELinux status
 
 
 
