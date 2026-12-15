@@ -149,9 +149,9 @@ ufw         - Manages firewall rules (Ubuntu)
 firewall-cmd - Manages firewalld rules (RHEL/CentOS)
 fail2ban-client - Manages Fail2ban bans and jails
 sestatus    - Shows SELinux status
-
-
-
+openssl     - Handles certificates, keys, and encryption
+last        - Shows login history
+lastb       - Shows failed login attempts
 
 # ------------------------------------------
 # Web Requests & Downloads
