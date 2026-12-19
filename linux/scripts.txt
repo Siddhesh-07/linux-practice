@@ -141,3 +141,7 @@ if ping -c 4 "$HOST" &>/dev/null; then
 else
     echo "ERROR: Unable to reach $HOST"
 fi
+
+---------------------------------------------------
+
+#!/bin/bash
