@@ -175,3 +175,6 @@ export      - Sets environment variables for the current shell
 # ------------------------------------------
 hostnamectl - Displays or manages hostname settings
 timedatectl - Displays or manages system time settings
+uname       - Shows kernel and system information
+uptime      - Shows how long the system has been running
+date        - Shows or sets the date and time
